@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Application calcul mental JS par Olutobi AKINSINMIDE</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.metroui.org.ua/current/metro.css"
+    />
+  </head>
+  <body>
+    <h1>Calcul Mental</h1>
+    <p>calculez la somme des nombres et saissez dans le champ réponse.</p>
+    <div class="cell-5">
+      <div class="form-group">
+        <input
+          type="text"
+          data-role="input"
+          data-prepend="Nombre A:"
+          id="nombreA"
+          readonly
+        />
+      </div>
+
+      <div class="form-group">+</div>
+      <div class="form-group">
+        <input
+          type="text"
+          data-role="input"
+          data-prepend="Nombre B:"
+          id="nombreB"
+          readonly
+        />
+      </div>
+      <div class="form-group">
+        <input
+          type="text"
+          data-role="input"
+          data-prepend="Réponse: "
+          id="reponse"
+        />
+      </div>
+      <div class="form-group d-flex flex-row gap-2">
+        <input
+          type="button"
+          class="button"
+          id="repondre"
+          value="Repondre"
+          onclick="repondre()"
+        />
+
+        <!-- <input
+          class="button"
+          type="button"
+          id="relancer"
+          value="relancer"
+          onclick="init()"
+        /> -->
+      </div>
+
+      <div class="form-group">
+        <div id="preussite">Réusite</div>
+        <div
+          data-role="progress"
+          id="progression"
+          data-type="buffer"
+          data-value="0"
+          data-buffer="0"
+        ></div>
+      </div>
+    </div>
+    <script src="https://cdn.metroui.org.ua/current/metro.js"></script>
+    <script src="js/calcul.js"></script>
+
+    <!-- <div id="cadreNombre">
+      Nombre A <input type="text" id="nombreA" value="15" readonly />
+    </div>
+    +
+    <div id="cadreNombre">
+      Nombre B<input type="text" id="nombreB" readonly />
+    </div>
+    <div id="cadreReponse">Réponse<input type="text" id="reponse" /></div>
+    <input type="button" id="repondre" value="repondre" onclick="repondre()" /> -->
+  </body>
+</html>
